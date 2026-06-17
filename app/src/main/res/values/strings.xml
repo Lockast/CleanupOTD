@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cleanup on this day</string>
+
+    <string name="nav_today">Today</string>
+    <string name="nav_tags">Tags</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="perm_rationale_title">Media access required</string>
+    <string name="perm_rationale_body">This app reads your gallery to show photos and videos from today across all years. Grant access to images and videos to continue.</string>
+    <string name="perm_grant">Grant access</string>
+    <string name="perm_denied_title">Permission denied</string>
+    <string name="perm_denied_body">Without media access, the app cannot show your on-this-day gallery. You can grant it in Android Settings → Apps → Cleanup on this day → Permissions.</string>
+    <string name="perm_open_settings">Open app settings</string>
+
+    <string name="empty_today_title">Nothing from this day</string>
+    <string name="empty_today_body">No photos or videos found taken on %1$s in any previous year.</string>
+
+    <string name="notification_channel_name">Daily reminder</string>
+    <string name="notification_title">Cleanup on this day</string>
+    <string name="notification_body">See photos and videos from this day across the years.</string>
+
+    <string name="settings_reminder_section">Daily reminder</string>
+    <string name="settings_reminder_enable">Enable reminder</string>
+    <string name="settings_reminder_time">Reminder time</string>
+    <string name="settings_permissions_section">Permissions</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_limitations_title">Android limitations</string>
+    <string name="settings_limitations_body">OnePlus Private Safe and other hidden/locked gallery areas are not accessible to third-party apps through standard Android APIs. Media in those areas will not appear here.</string>
+
+    <string name="action_delete">Delete</string>
+    <string name="action_move">Move to folder</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_contact_avatar">Set as contact photo</string>
+    <string name="action_make_private">Make private</string>
+    <string name="action_add_tags">Add tags</string>
+
+    <string name="delete_confirm_title">Delete %1$d item(s)?</string>
+    <string name="delete_confirm_body">This will permanently delete the selected media. This action cannot be undone.</string>
+    <string name="delete_confirm_yes">Delete</string>
+    <string name="delete_confirm_no">Cancel</string>
+
+    <string name="private_explain_title">Move to app-private storage</string>
+    <string name="private_explain_body">This will move the selected media into app-private storage. It will no longer appear in your gallery or other apps. You can restore it from the Tags screen. The original will be deleted only after the private copy succeeds.</string>
+    <string name="private_confirm">Move and hide</string>
+
+    <string name="contact_perm_rationale">To set a contact photo, the app needs permission to read and write your contacts.</string>
+    <string name="contact_perm_grant">Grant contacts access</string>
+</resources>
